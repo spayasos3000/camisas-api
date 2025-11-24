@@ -1,0 +1,79 @@
+<ns0:project xmlns:ns0="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <ns0:modelVersion>4.0.0</ns0:modelVersion>
+
+    <ns0:parent>
+        <ns0:groupId>org.springframework.boot</ns0:groupId>
+        <ns0:artifactId>spring-boot-starter-parent</ns0:artifactId>
+        <ns0:version>3.2.5</ns0:version>
+        <ns0:relativePath />
+    </ns0:parent>
+
+    <ns0:groupId>com.example</ns0:groupId>
+    <ns0:artifactId>camisas-api</ns0:artifactId>
+    <ns0:version>0.0.1-SNAPSHOT</ns0:version>
+    <ns0:packaging>jar</ns0:packaging>
+
+    <ns0:properties>
+        <ns0:java.version>17</ns0:java.version>
+        <ns0:kotlin.version>1.9.23</ns0:kotlin.version>
+    </ns0:properties>
+
+    <ns0:dependencies>
+        <ns0:dependency>
+            <ns0:groupId>org.springframework.boot</ns0:groupId>
+            <ns0:artifactId>spring-boot-starter-web</ns0:artifactId>
+        </ns0:dependency>
+
+        <ns0:dependency>
+            <ns0:groupId>org.springframework.boot</ns0:groupId>
+            <ns0:artifactId>spring-boot-starter-data-jpa</ns0:artifactId>
+        </ns0:dependency>
+
+        <ns0:dependency>
+            <ns0:groupId>org.postgresql</ns0:groupId>
+            <ns0:artifactId>postgresql</ns0:artifactId>
+            <ns0:scope>runtime</ns0:scope>
+        </ns0:dependency>
+
+        <ns0:dependency>
+            <ns0:groupId>org.jetbrains.kotlin</ns0:groupId>
+            <ns0:artifactId>kotlin-stdlib-jdk8</ns0:artifactId>
+        </ns0:dependency>
+
+        <ns0:dependency>
+            <ns0:groupId>org.jetbrains.kotlin</ns0:groupId>
+            <ns0:artifactId>kotlin-reflect</ns0:artifactId>
+        </ns0:dependency>
+
+        <ns0:dependency>
+            <ns0:groupId>com.fasterxml.jackson.module</ns0:groupId>
+            <ns0:artifactId>jackson-module-kotlin</ns0:artifactId>
+        </ns0:dependency>
+    </ns0:dependencies>
+
+    <ns0:build>
+        <ns0:plugins>
+            <ns0:plugin>
+                <ns0:groupId>org.springframework.boot</ns0:groupId>
+                <ns0:artifactId>spring-boot-maven-plugin</ns0:artifactId>
+            <configuration><mainClass>com.example.demo.CamisasApiApplicationKt</mainClass></configuration></ns0:plugin>
+
+            <ns0:plugin>
+                <ns0:groupId>org.jetbrains.kotlin</ns0:groupId>
+                <ns0:artifactId>kotlin-maven-plugin</ns0:artifactId>
+                <ns0:version>${kotlin.version}</ns0:version>
+                <ns0:executions>
+                    <ns0:execution>
+                        <ns0:id>compile</ns0:id>
+                        <ns0:goals><ns0:goal>compile</ns0:goal></ns0:goals>
+                    </ns0:execution>
+                    <ns0:execution>
+                        <ns0:id>test-compile</ns0:id>
+                        <ns0:goals><ns0:goal>test-compile</ns0:goal></ns0:goals>
+                    </ns0:execution>
+                </ns0:executions>
+            </ns0:plugin>
+        </ns0:plugins>
+    </ns0:build>
+
+</ns0:project>
